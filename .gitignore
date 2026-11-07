@@ -1,0 +1,11 @@
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Source tree is ~760 MB and not needed for analysis; see README
+_sources/
+
+# Python cache
+__pycache__/
+*.pyc
